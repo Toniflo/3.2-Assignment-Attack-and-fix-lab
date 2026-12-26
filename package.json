@@ -1,0 +1,21 @@
+{
+  "name": "attack-and-fix-lab-3-2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ITLBT801 Assignment 3.2 - Local-only reentrancy, access-control, and unchecked-call lab",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "demo": "hardhat run scripts/demo.cjs"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.8",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "chai": "^4.5.0",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.17"
+  }
+}
